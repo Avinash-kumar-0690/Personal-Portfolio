@@ -25,7 +25,7 @@
 
 const Skills = () => {
   return (
-    <section id="skills" className=" skills-section py-5 w-11/12 bg-[#220d3c] text-white rounded-2xl">
+    <section id="skills" className=" skills-section py-5 w-full sm:w-11/12 bg-[#220d3c] text-white rounded-2xl">
       <div className="nebula-top"></div>
       <div className="max-w-6xl mx-auto px-6">
 

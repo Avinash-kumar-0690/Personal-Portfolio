@@ -38,16 +38,5 @@ export const projects: Project[] = [
     image: DashboardImg,
   },
 
-  {
-    id: 3,
-    title: "Personal Portfolio",
-    summary:
-      "Performance-focused portfolio with reusable architecture and clean UX.",
-    description:
-      "Built a responsive developer portfolio emphasizing component reusability, clean layout structure, and smooth navigation. Designed modular UI sections to allow easy content updates and future scalability. Optimized asset usage and layout rendering for faster load times and better user experience. Structured the project to reflect real-world frontend practices, including separation of concerns and maintainable styling with Tailwind.",
-    tech: ["React", "TypeScript", "Tailwind", "React Router"],
-    github: "https://github.com/yourusername/portfolio",
-    live: "https://yourportfolio.vercel.app",
-    image: cartifyImg,
-  },
+  
 ]

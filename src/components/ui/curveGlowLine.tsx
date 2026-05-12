@@ -1,11 +1,12 @@
-
 const CurveGlowLine = () => {
   return (
-    <div className="glass-curve-wrapper">
+
+    <div className="glass-curve-wrapper w-full sm:w-11/12 overflow-hidden">
       <svg
         viewBox="0 0 1440 320"
-        preserveAspectRatio="none"
-        className="glass-curve-svg"
+    
+        preserveAspectRatio="none" 
+        className="glass-curve-svg w-full h-25 md:h-50"
       >
         <path
           fill="none"

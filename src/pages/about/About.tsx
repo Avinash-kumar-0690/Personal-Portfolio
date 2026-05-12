@@ -7,7 +7,7 @@ const About = () => {
       className="  px-6 md:px-12 py-14
       rounded-3xl
       bg-[#030105]/60
-      w-11/12
+       w-full sm:w-11/12
       backdrop-blur-xl
       border border-purple-500/20
       shadow-xl shadow-purple-900/20 drop-shadow-fuchsia-100"
