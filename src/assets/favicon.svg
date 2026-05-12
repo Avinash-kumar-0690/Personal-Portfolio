@@ -1,0 +1,15 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="28" fill="#020108"/>
+
+  <path 
+    d="M64 20L100 108H84L76 88H52L44 108H28L64 20ZM57 74H71L64 55L57 74Z" 
+    fill="url(#grad)"
+  />
+
+  <defs>
+    <linearGradient id="grad" x1="28" y1="20" x2="100" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+</svg>

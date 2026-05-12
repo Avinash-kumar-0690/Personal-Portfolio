@@ -114,7 +114,7 @@ const Contact = () => {
                 />
 
                 <a
-                  href="mailto:avinash.kumar.bind08@gmail.com"
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=avinash.kumar.bind08@gmail.com" target="_blank"
                   className="hover:text-purple-400 transition-colors break-all text-sm md:text-base"
                 >
                   avinash.kumar.bind08@gmail.com

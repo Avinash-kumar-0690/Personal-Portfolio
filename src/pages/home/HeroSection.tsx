@@ -1,4 +1,4 @@
-import myResume from "../../assets/My Resume.pdf";
+import myResume from "../../assets/avinash-resume.pdf"
 
 const HeroSection = () => {
   return (
